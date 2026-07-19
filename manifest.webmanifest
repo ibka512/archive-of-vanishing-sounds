@@ -1,0 +1,14 @@
+{
+  "name": "Archive of Vanishing Sounds — Living Archive Edition",
+  "short_name": "Living Archive",
+  "description": "A local-first interactive archive of sound, memory and the city by ib_ka.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101318",
+  "theme_color": "#b94b3d",
+  "lang": "zh-Hant",
+  "icons": [
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}

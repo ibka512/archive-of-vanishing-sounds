@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="88" fill="#101318"/>
+  <circle cx="356" cy="150" r="96" fill="#b94b3d"/>
+  <path d="M96 398V128m0 270h292M150 346V180m0 166h184M204 294V232m0 62h78" fill="none" stroke="#e9e4d9" stroke-width="8" opacity=".82"/>
+  <text x="310" y="392" fill="#d8a438" font-size="82" font-family="serif">聴</text>
+</svg>
