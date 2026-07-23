@@ -1,3 +1,5 @@
+https://ibka512.github.io/archive-of-vanishing-sounds/
+
 # Archive of Vanishing Sounds — Living Archive Edition
 
 An interactive, local-first digital art archive by **ib_ka**. The project combines editorial design, generative music, browser-based field recording, a 2D archive room, a generative exhibition, daily editions and an author workspace.
